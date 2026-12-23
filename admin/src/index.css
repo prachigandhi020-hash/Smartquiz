@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "izitoast/dist/css/iziToast.min.css";
+@layer base {
+  body {
+    font-family: Inter, system-ui, sans-serif;
+  }
+}
